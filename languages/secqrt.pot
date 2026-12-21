@@ -1,0 +1,1166 @@
+# Copyright (C) 2026 Aidweb Solutions LLP
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SecQRT 0.5.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/secqrt\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-13T11:06:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: secqrt\n"
+
+#. Plugin Name of the plugin
+#: secqrt.php
+#: includes/Admin/AdminMenu.php:42
+#: includes/Admin/AdminMenu.php:43
+msgid "SecQRT"
+msgstr ""
+
+#. Description of the plugin
+#: secqrt.php
+msgid "Protect. Detect. Secure. A lightweight, local-first WordPress security platform."
+msgstr ""
+
+#. Author of the plugin
+#: secqrt.php
+msgid "Aidweb Solutions LLP"
+msgstr ""
+
+#. Author URI of the plugin
+#: secqrt.php
+msgid "https://aidwebsolutions.com/secqrt/"
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:59
+msgid "You do not have permission to access SecQRT."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:66
+msgid "SecQRT interface files are missing. Reinstall the plugin from an official release package."
+msgstr ""
+
+#: includes/Admin/AdminMenu.php:74
+msgid "SecQRT requires JavaScript to display the dashboard."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:52
+msgid "A plugin was activated."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:67
+msgid "A plugin was deactivated."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:87
+msgid "A plugin was deleted."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:105
+msgid "The active theme was changed."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:143
+msgid "A plugin was installed."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:144
+msgid "A plugin was updated."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:146
+msgid "A theme was installed."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:147
+msgid "A theme was updated."
+msgstr ""
+
+#: includes/Audit/SiteChangeHooks.php:175
+msgid "A user role was changed."
+msgstr ""
+
+#: includes/Core/Activator.php:38
+msgid "SecQRT was activated."
+msgstr ""
+
+#: includes/Core/Deactivator.php:38
+msgid "SecQRT was deactivated."
+msgstr ""
+
+#: includes/Firewall/FirewallHooks.php:65
+msgid "Access from your network is temporarily restricted. Contact the site administrator."
+msgstr ""
+
+#: includes/Firewall/FirewallHooks.php:69
+msgid "Access restricted"
+msgstr ""
+
+#: includes/Firewall/FirewallHooks.php:123
+msgid "An administrator account was created."
+msgstr ""
+
+#: includes/Firewall/FirewallHooks.php:145
+msgid "Administrator privileges were granted."
+msgstr ""
+
+#: includes/Firewall/FirewallHooks.php:152
+msgid "Administrator privileges were removed."
+msgstr ""
+
+#. translators: %s: description of the URL pattern that matched.
+#: includes/Firewall/FirewallService.php:78
+#, php-format
+msgid "Request matched a rule for %s."
+msgstr ""
+
+#: includes/Firewall/FirewallService.php:94
+msgid "A request from a blocked address was refused."
+msgstr ""
+
+#: includes/Firewall/FirewallService.php:102
+msgid "A request was refused."
+msgstr ""
+
+#: includes/Firewall/FirewallService.php:154
+msgid "An address was locked out after repeated failed sign-ins."
+msgstr ""
+
+#: includes/Firewall/FirewallService.php:193
+msgid "An administrator blocked an address."
+msgstr ""
+
+#: includes/Firewall/FirewallService.php:208
+msgid "An address was unblocked."
+msgstr ""
+
+#. translators: 1: minimum allowed value, 2: maximum allowed value.
+#: includes/Firewall/FirewallSettings.php:92
+#, php-format
+msgid "Enter a whole number from %1$d to %2$d."
+msgstr ""
+
+#: includes/Firewall/FirewallSettings.php:105
+msgid "Choose one of the listed options."
+msgstr ""
+
+#. translators: %d: maximum number of addresses allowed.
+#: includes/Firewall/FirewallSettings.php:120
+#, php-format
+msgid "Enter up to %d valid IP addresses, one per line."
+msgstr ""
+
+#: includes/Firewall/FirewallSettings.php:130
+#: includes/Notifications/NotificationSettings.php:66
+#: includes/Settings/Settings.php:77
+msgid "This setting does not exist."
+msgstr ""
+
+#: includes/Firewall/RequestRules.php:56
+msgid "null byte in the URL"
+msgstr ""
+
+#: includes/Firewall/RequestRules.php:57
+msgid "directory traversal in the URL"
+msgstr ""
+
+#: includes/Firewall/RequestRules.php:58
+msgid "SQL keyword pattern in the URL"
+msgstr ""
+
+#: includes/Firewall/RequestRules.php:59
+msgid "suspicious URL pattern"
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:34
+msgid "Application passwords are disabled when unused"
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:45
+msgid "Application passwords are disabled."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:49
+msgid "Application passwords are available on this site."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:50
+msgid "Application passwords let apps sign in without the account password."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:51
+msgid "Each one is a credential that can be misused if it leaks."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:52
+msgid "Disable application passwords if no app or service on this site uses them."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:54
+msgid "Check whether an app, mobile client or integration needs application passwords."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:55
+msgid "If none does, disable them with a must-use plugin."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:56
+msgid "The plugin makes wp_is_application_passwords_available() return false."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:57
+msgid "Revoke any application password you do not recognise on each profile."
+msgstr ""
+
+#: includes/Hardening/Checks/ApplicationPasswordsDisabledCheck.php:59
+msgid "Reload SecQRT. This check passes when application passwords are disabled."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:34
+msgid "WordPress core is up to date"
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:46
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:46
+msgid "Update data is not available yet, so this check is excluded from the score."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:51
+msgid "No core update is pending."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:55
+msgid "A WordPress core update is available."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:56
+msgid "Security fixes in core updates are not applied until the update is installed."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:57
+msgid "Back up the site, then update WordPress from Dashboard > Updates."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:59
+msgid "Create a full backup of files and the database."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:60
+msgid "Open Dashboard > Updates and select Update Now."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:61
+msgid "Check the front end and the admin area after the update finishes."
+msgstr ""
+
+#: includes/Hardening/Checks/CoreUpToDateCheck.php:63
+msgid "Reload SecQRT after updating. This check passes when no core update is pending."
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:34
+msgid "Database table prefix is not the default"
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:45
+msgid "The site uses a custom table prefix."
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:49
+msgid "The site uses the default table prefix \"wp_\"."
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:50
+msgid "Attacks often assume the default \"wp_\" prefix. A custom prefix removes that assumption."
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:54
+msgid "Renaming the prefix on a live site is risky. Use a tested backup and a migration tool."
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:59
+msgid "Low priority. Do not rename the prefix on a live site without a tested backup."
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:63
+msgid "For new installations, choose a custom prefix during setup."
+msgstr ""
+
+#: includes/Hardening/Checks/CustomTablePrefixCheck.php:65
+msgid "Reload SecQRT after any change. This check passes when the prefix differs from wp_."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:34
+msgid "Debug mode is disabled"
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:45
+#: includes/Support/SystemDiagnostics.php:188
+msgid "WP_DEBUG is off."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:49
+msgid "WP_DEBUG is on."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:50
+msgid "Debug output can reveal file paths, database errors and plugin internals to visitors."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:54
+msgid "Set WP_DEBUG to false in wp-config.php on live sites. Use a staging site for debugging."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:59
+#: includes/Hardening/Checks/FileEditingCheck.php:56
+msgid "Make a backup of wp-config.php."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:60
+msgid "Change define( 'WP_DEBUG', true ); to define( 'WP_DEBUG', false );."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:61
+msgid "Reload the site and confirm that no warnings appear on the front end."
+msgstr ""
+
+#: includes/Hardening/Checks/DebugModeCheck.php:63
+msgid "Reload SecQRT. This check passes when WP_DEBUG is off."
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:34
+msgid "Dashboard file editing is disabled"
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:45
+msgid "DISALLOW_FILE_EDIT is enabled."
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:49
+msgid "Theme and plugin file editing is available from the dashboard."
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:50
+msgid "An attacker with an administrator session can insert PHP code through the built-in editor."
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:54
+msgid "Add define( \"DISALLOW_FILE_EDIT\", true ); to wp-config.php."
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:57
+msgid "Add define( 'DISALLOW_FILE_EDIT', true ); above the line that says 'That's all, stop editing!'."
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:61
+msgid "Confirm that Appearance > Theme File Editor is no longer available."
+msgstr ""
+
+#: includes/Hardening/Checks/FileEditingCheck.php:63
+msgid "Reload SecQRT. This check passes when DISALLOW_FILE_EDIT is true."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:34
+msgid "HTTPS is enabled"
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:45
+msgid "The site address and home address both use HTTPS."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:49
+msgid "The site address or home address does not use HTTPS."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:50
+msgid "Passwords and session cookies sent over plain HTTP can be intercepted on shared networks."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:54
+msgid "Install an SSL certificate and switch both WordPress addresses to https://."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:56
+msgid "Confirm that the site loads over https:// in a browser."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:57
+msgid "In Settings > General, change WordPress Address (URL) and Site Address (URL) to https://."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:61
+msgid "Redirect all HTTP requests to HTTPS in your web server configuration."
+msgstr ""
+
+#: includes/Hardening/Checks/HttpsEnabledCheck.php:63
+msgid "Reload SecQRT. This check passes when both addresses start with https://."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:34
+msgid "No plugins are installed but inactive"
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:46
+msgid "Plugin list is not available, so this check is excluded from the score."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:51
+msgid "Every installed plugin is active."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:55
+msgid "Installed plugins are inactive."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:56
+msgid "Inactive plugins are not in use, but they are often forgotten during updates."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:57
+msgid "Their code stays on the server."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:58
+msgid "Delete the plugins you no longer use."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:60
+msgid "Open Plugins and review each inactive plugin."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:61
+msgid "Delete plugins you do not need. Keep a backup first."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:62
+msgid "Confirm the site still works after each removal."
+msgstr ""
+
+#: includes/Hardening/Checks/InactivePluginsCheck.php:64
+msgid "Reload SecQRT. This check passes when no installed plugin is inactive."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:34
+msgid "Unused themes are removed"
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:46
+msgid "Theme list is not available, so this check is excluded from the score."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:51
+msgid "Two or fewer inactive themes are installed."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:55
+msgid "More than two inactive themes are installed."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:56
+msgid "Unused themes add code that is not maintained as closely as the active theme."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:57
+msgid "One default theme as a fallback is reasonable."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:58
+msgid "Delete themes you do not use, keeping the active theme and one default fallback."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:60
+msgid "Open Appearance > Themes."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:61
+msgid "Delete inactive themes you do not need."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:62
+msgid "Keep the active theme and one WordPress default theme as a fallback."
+msgstr ""
+
+#: includes/Hardening/Checks/InactiveThemesCheck.php:64
+msgid "Reload SecQRT. This check passes when no more than two inactive themes remain."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:34
+msgid "No account uses the username \"admin\""
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:45
+msgid "No user has the login \"admin\"."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:49
+msgid "A user account has the login \"admin\"."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:50
+msgid "Brute-force attacks start with the username \"admin\". Removing it halves what an attacker must guess."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:54
+msgid "Create a new administrator with a different login, then delete the \"admin\" account."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:59
+msgid "Create a new administrator account with a unique login and a strong password."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:63
+msgid "Log in as the new account and confirm it can manage the site."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:64
+msgid "Delete the \"admin\" account, and assign its content to the new account when WordPress asks."
+msgstr ""
+
+#: includes/Hardening/Checks/NoDefaultAdminUsernameCheck.php:69
+msgid "Reload SecQRT. This check passes when no user has the login \"admin\"."
+msgstr ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:34
+msgid "Plugins are up to date"
+msgstr ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:51
+msgid "No plugin update is pending."
+msgstr ""
+
+#. translators: %d: number of plugin updates available.
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:57
+#, php-format
+msgid "%d plugin update is available."
+msgid_plural "%d plugin updates are available."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:65
+msgid "Outdated plugins are a common entry point for attacks, and vendors fix vulnerabilities in updates."
+msgstr ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:69
+msgid "Update the listed plugins, testing each one on a staging site first when possible."
+msgstr ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:74
+msgid "Make a backup of files and the database."
+msgstr ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:75
+msgid "Open Dashboard > Updates and update the plugins one at a time."
+msgstr ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:76
+msgid "Remove plugins you no longer use instead of leaving them outdated."
+msgstr ""
+
+#: includes/Hardening/Checks/PluginsUpToDateCheck.php:78
+msgid "Reload SecQRT after updating. This check passes when no plugin update is pending."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:34
+msgid "User list is not public through the REST API"
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:45
+msgid "The REST API user list does not answer anonymous requests."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:49
+msgid "The REST API user list answers anonymous requests."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:50
+msgid "A public user list shows usernames to anyone. Usernames are half of a sign-in attempt."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:51
+msgid "Restrict the users endpoint to signed-in users."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:53
+msgid "Add a must-use plugin that refuses anonymous requests to /wp/v2/users."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:54
+msgid "Confirm that the users endpoint returns an authorisation error when signed out."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:55
+msgid "Keep author archives and login names private, too."
+msgstr ""
+
+#: includes/Hardening/Checks/RestUsersNotPublicCheck.php:57
+msgid "Reload SecQRT. This check passes when the users endpoint refuses anonymous requests."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:34
+msgid "Authentication salts are unique"
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:45
+msgid "All authentication keys and salts are set to unique values."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:49
+msgid "One or more authentication keys or salts are missing or still use a placeholder value."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:53
+msgid "Predictable salts make stolen cookies easier to forge and weaken password hashing."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:57
+msgid "Generate new keys at the WordPress secret-key service and replace the values in wp-config.php."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:62
+msgid "Open https://api.wordpress.org/secret-key/1.1/salt/ and copy the output."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:63
+msgid "Back up wp-config.php, then replace the AUTH_KEY to NONCE_SALT lines with the new values."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:67
+msgid "Log out and log back in. Existing sessions stop working, which is expected."
+msgstr ""
+
+#: includes/Hardening/Checks/SaltsConfiguredCheck.php:69
+msgid "Reload SecQRT. This check passes when every salt is set to a unique value."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:34
+msgid "wp-config.php is not writable by others"
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:46
+msgid "The file permissions could not be read, so this check is excluded from the score."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:51
+msgid "wp-config.php is not writable by group or other users."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:55
+msgid "wp-config.php is writable by group or other users."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:56
+msgid "wp-config.php holds database credentials and security keys."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:57
+msgid "A writable file lets other accounts on the server change them."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:58
+msgid "Set the file to 0640, or 0600 if your host allows."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:60
+msgid "Check the file permissions with your host's file manager or SFTP client."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:61
+msgid "Set wp-config.php to 0640, or 0600 if your host runs PHP as the file owner."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:62
+msgid "Reload the site and confirm it still loads."
+msgstr ""
+
+#: includes/Hardening/Checks/WpConfigPermissionsCheck.php:64
+msgid "Reload SecQRT. This check passes when group and other write permissions are cleared."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:34
+msgid "XML-RPC sign-in is blocked"
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:45
+msgid "XML-RPC sign-in is refused. Public methods may still answer."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:49
+msgid "XML-RPC sign-in is allowed."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:50
+msgid "XML-RPC can be used to try many passwords in one request, which bypasses simple login rate limits."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:54
+msgid "Disable XML-RPC unless a mobile app or service you use requires it."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:56
+msgid "Check whether any app, Jetpack, or remote publishing tool depends on XML-RPC."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:60
+msgid "If none does, disable it with a must-use plugin using the xmlrpc_enabled filter."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:64
+msgid "Blocking xmlrpc.php at the web server is also an option."
+msgstr ""
+
+#: includes/Hardening/Checks/XmlRpcDisabledCheck.php:66
+msgid "Reload SecQRT. This check passes when XML-RPC is disabled."
+msgstr ""
+
+#: includes/Hardening/HealthScore.php:85
+msgid "Each check has a weight from 1 to 3, based on its severity."
+msgstr ""
+
+#: includes/Hardening/HealthScore.php:86
+msgid "The score is passed weight divided by evaluated weight, as a percentage."
+msgstr ""
+
+#: includes/Hardening/HealthScore.php:87
+msgid "Checks whose data is unavailable are left out, so they never count as passes."
+msgstr ""
+
+#: includes/Notifications/NotificationScheduler.php:53
+msgid "Every five minutes (SecQRT)"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/Notifications/NotificationService.php:67
+#, php-format
+msgid "[SecQRT] Alert on %s"
+msgstr ""
+
+#: includes/Notifications/NotificationService.php:74
+msgid "Sign in to SecQRT to review this event."
+msgstr ""
+
+#: includes/Notifications/NotificationService.php:103
+msgid "[SecQRT] Weekly security summary"
+msgstr ""
+
+#: includes/Notifications/NotificationSettings.php:54
+msgid "Enter a valid email address, or leave it empty to turn notifications off."
+msgstr ""
+
+#: includes/Notifications/NotificationSettings.php:71
+#: includes/REST/VulnerabilitiesController.php:154
+msgid "Use true or false."
+msgstr ""
+
+#. translators: %s: date (Y-m-d).
+#: includes/Notifications/WeeklySummary.php:31
+#, php-format
+msgid "SecQRT weekly summary, up to %s."
+msgstr ""
+
+#: includes/Notifications/WeeklySummary.php:35
+msgid "Activity in the last seven days:"
+msgstr ""
+
+#: includes/Notifications/WeeklySummary.php:41
+msgid "  No events were recorded."
+msgstr ""
+
+#. translators: %d: number of open scanner findings.
+#: includes/Notifications/WeeklySummary.php:53
+#, php-format
+msgid "Open scanner findings: %d"
+msgstr ""
+
+#: includes/Notifications/WeeklySummary.php:57
+msgid "Sign in to SecQRT to review the details."
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:72
+msgid "Not calculated"
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:101
+msgid "No failing checks."
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:102
+msgid "No activity recorded."
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:103
+msgid "This summary covers the checks SecQRT can run today. It is not a full security audit."
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:109
+#: includes/Reports/ReportBuilder.php:111
+msgid "SecQRT security summary"
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:114
+msgid "Health score"
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:115
+msgid "Open scanner findings"
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:117
+msgid "Recommendations"
+msgstr ""
+
+#: includes/Reports/ReportBuilder.php:119
+msgid "Recent activity"
+msgstr ""
+
+#: includes/REST/FindingsController.php:142
+#: includes/REST/FindingsController.php:164
+msgid "That finding does not exist."
+msgstr ""
+
+#: includes/REST/FindingsController.php:174
+msgid "A scanner finding was ignored."
+msgstr ""
+
+#: includes/REST/FindingsController.php:177
+msgid "A scanner finding was marked resolved."
+msgstr ""
+
+#: includes/REST/FirewallController.php:151
+#: includes/REST/NotificationsController.php:96
+#: includes/REST/SettingsController.php:86
+msgid "Send the settings as a JSON object."
+msgstr ""
+
+#: includes/REST/FirewallController.php:161
+#: includes/REST/NotificationsController.php:106
+#: includes/REST/SettingsController.php:96
+#: includes/REST/VulnerabilitiesController.php:151
+msgid "Some settings are not valid."
+msgstr ""
+
+#: includes/REST/FirewallController.php:175
+msgid "Firewall settings were updated."
+msgstr ""
+
+#: includes/REST/FirewallController.php:229
+#: includes/REST/FirewallController.php:267
+msgid "Enter a valid IP address."
+msgstr ""
+
+#: includes/REST/FirewallController.php:237
+msgid "Choose a duration of up to 720 hours, or 0 for permanent."
+msgstr ""
+
+#: includes/REST/FirewallController.php:245
+msgid "You cannot block this address because it is yours or the server's."
+msgstr ""
+
+#: includes/REST/NotificationsController.php:120
+msgid "Notification settings were updated."
+msgstr ""
+
+#: includes/REST/ScansController.php:136
+#: includes/Scanner/ScanException.php:43
+msgid "That scan does not exist."
+msgstr ""
+
+#: includes/REST/SettingsController.php:110
+msgid "SecQRT settings were updated."
+msgstr ""
+
+#: includes/REST/VulnerabilitiesController.php:164
+msgid "Vulnerability lookup was turned on."
+msgstr ""
+
+#: includes/REST/VulnerabilitiesController.php:165
+msgid "Vulnerability lookup was turned off."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:49
+msgid "WordPress core file differs from the official release"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:50
+msgid "Compare the file with a fresh copy from WordPress.org. If you did not edit it, replace it with the official file. Do not delete it first, and keep wp-config.php and wp-content."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:56
+msgid "Unexpected PHP file in a WordPress core location"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:57
+msgid "Check whether you added this file. If not, review its contents in a text editor, keep a copy, and consult your host or a security professional before removing it."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:63
+msgid "Official WordPress core file is missing"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:64
+msgid "Restore the file from a fresh copy of the same WordPress version. Some hosts remove optional files, so confirm the site still works."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:70
+msgid "Known web shell signature found"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:71
+msgid "Treat the site as compromised. Take a full backup for forensics, change all administrator and FTP passwords, and remove the file from a clean copy of the site. Consider a professional incident review."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:77
+msgid "PHP file shows patterns common in malicious code"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:78
+msgid "Patterns like these are sometimes legitimate in plugins. Check the file's source: if it came from a plugin or theme you installed, reinstall that package from its official source. If not, treat it as suspicious and seek a professional review before deleting it."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:84
+msgid "PHP file inside the uploads folder"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:85
+msgid "The uploads folder should only hold media. Check where the file came from. If you did not put it there, treat the site as possibly compromised and review it before removing it."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:91
+msgid "File differs from its first recorded version"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:92
+msgid "Updates change files, so this is often expected after an update. If you did not update or edit this file, review it."
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:98
+msgid "PHP file in uploads was modified recently"
+msgstr ""
+
+#: includes/Scanner/DetectionRules.php:99
+msgid "Uploads rarely change code. Confirm that you or a trusted plugin made this change."
+msgstr ""
+
+#: includes/Scanner/ScanException.php:39
+msgid "A scan is already running. Wait for it to finish or cancel it first."
+msgstr ""
+
+#: includes/Scanner/ScanException.php:44
+msgid "Only a queued or running scan can be cancelled."
+msgstr ""
+
+#: includes/Scanner/ScanException.php:45
+msgid "The scan request could not be completed."
+msgstr ""
+
+#: includes/Scanner/ScanExclusions.php:56
+msgid "Send exclusions as a list of paths."
+msgstr ""
+
+#. translators: %d: maximum number of exclusions allowed.
+#: includes/Scanner/ScanExclusions.php:66
+#, php-format
+msgid "Use at most %d exclusions."
+msgstr ""
+
+#: includes/Scanner/ScanExclusions.php:82
+msgid "Use paths inside the WordPress folder, e.g. wp-content/cache."
+msgstr ""
+
+#: includes/Scanner/ScanScheduler.php:51
+msgid "Every minute (SecQRT)"
+msgstr ""
+
+#: includes/Scanner/ScanService.php:53
+msgid "A malware and file integrity scan was started."
+msgstr ""
+
+#: includes/Scanner/ScanService.php:94
+msgid "A scan was cancelled."
+msgstr ""
+
+#: includes/Scanner/ScanWorker.php:294
+msgid "A scan finished."
+msgstr ""
+
+#: includes/Scanner/ScanWorker.php:355
+msgid "A scan could not finish and was stopped."
+msgstr ""
+
+#: includes/Settings/Settings.php:68
+msgid "Enter valid exclusions."
+msgstr ""
+
+#: includes/Settings/Settings.php:84
+msgid "Enter a whole number."
+msgstr ""
+
+#. translators: 1: minimum allowed value, 2: maximum allowed value.
+#: includes/Settings/Settings.php:93
+#, php-format
+msgid "Enter a value from %1$d to %2$d."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:55
+msgid "PHP version"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:59
+msgid "Meets the SecQRT minimum of PHP 8.1."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:60
+msgid "SecQRT requires PHP 8.1 or newer."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:75
+msgid "WordPress version"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:79
+msgid "Meets the SecQRT minimum of WordPress 6.4."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:80
+msgid "SecQRT requires WordPress 6.4 or newer."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:96
+msgid "Database server"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:98
+#: includes/Support/SystemDiagnostics.php:226
+msgid "Unknown"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:99
+msgid "MySQL or MariaDB version reported by the server."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:114
+msgid "Database schema"
+msgstr ""
+
+#. translators: %d: database schema version number.
+#: includes/Support/SystemDiagnostics.php:118
+#, php-format
+msgid "Version %d"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:122
+msgid "The SecQRT schema has been installed."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:123
+msgid "The SecQRT schema has not been installed. Deactivate and reactivate the plugin."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:140
+msgid "Database tables"
+msgstr ""
+
+#. translators: 1: number of SecQRT tables found, 2: number of SecQRT tables expected.
+#: includes/Support/SystemDiagnostics.php:144
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:149
+msgid "All SecQRT tables exist."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:150
+msgid "Some SecQRT tables are missing. Deactivate and reactivate the plugin to repair them."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:164
+msgid "HTTPS"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:166
+#: includes/Support/SystemDiagnostics.php:185
+msgid "Enabled"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:166
+msgid "Not detected"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:168
+msgid "The current request was served over HTTPS."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:169
+msgid "This request was not served over HTTPS. Use HTTPS for the admin area and logins."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:183
+msgid "Debug mode"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:185
+msgid "Disabled"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:187
+msgid "WP_DEBUG is on. Disable it on production sites to avoid leaking error details."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:202
+msgid "Background scheduling"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:204
+msgid "System cron"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:204
+msgid "WP-Cron"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:206
+msgid "WP-Cron is disabled, so a system cron job must trigger wp-cron.php."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:207
+msgid "WP-Cron runs when the site receives traffic, so background scans can be delayed on quiet sites."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:224
+msgid "PHP memory limit"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:227
+msgid "Scanner batches are sized to stay within this limit."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:241
+msgid "Firewall and login protection"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:243
+msgid "Paused"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:243
+msgid "Active"
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:245
+msgid "SECQRT_EMERGENCY_DISABLE is set in wp-config.php. Blocks and URL checks are off."
+msgstr ""
+
+#: includes/Support/SystemDiagnostics.php:249
+msgid "Blocks, lockouts and URL checks are enforced."
+msgstr ""
+
+#: secqrt.php:33
+msgid "SecQRT requires PHP 8.1 or newer. The plugin has not been loaded."
+msgstr ""
+
+#: secqrt.php:47
+msgid "SecQRT is missing its autoloader. Reinstall the plugin from an official release package."
+msgstr ""

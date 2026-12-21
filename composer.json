@@ -1,0 +1,61 @@
+{
+	"name": "aidwebsolutions/secqrt",
+	"description": "SecQRT - WordPress security plugin by Aidweb Solutions LLP. Protect. Detect. Secure.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"homepage": "https://aidwebsolutions.com",
+	"authors": [
+		{
+			"name": "Aidweb Solutions LLP",
+			"homepage": "https://aidwebsolutions.com"
+		}
+	],
+	"require": {
+		"php": ">=8.1"
+	},
+	"require-dev": {
+		"brain/monkey": "^2.6",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"phpstan/extension-installer": "^1.4",
+		"phpstan/phpstan": "^2.0",
+		"phpstan/phpstan-strict-rules": "^2.0",
+		"phpunit/phpunit": "^10.5",
+		"squizlabs/php_codesniffer": "^3.10",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-coding-standards/wpcs": "^3.1"
+	},
+	"autoload": {
+		"psr-4": {
+			"SecQRT\\": "includes/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"SecQRT\\Tests\\": "tests/"
+		}
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"phpstan/extension-installer": true
+		},
+		"optimize-autoloader": true,
+		"preferred-install": "dist",
+		"sort-packages": true
+	},
+	"scripts": {
+		"lint:phpcs": "phpcs --standard=phpcs.xml.dist",
+		"fix:phpcs": "phpcbf --standard=phpcs.xml.dist",
+		"lint:phpstan": "phpstan analyse --memory-limit=1G --configuration=phpstan.neon.dist",
+		"test:unit": "phpunit --testsuite Unit",
+		"test": [
+			"@test:unit"
+		],
+		"check": [
+			"@lint:phpcs",
+			"@lint:phpstan",
+			"@test:unit"
+		]
+	}
+}

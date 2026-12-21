@@ -1,0 +1,99 @@
+/*
+ * SecQRT design tokens, scoped to the SecQRT container so WordPress core admin
+ * elements and :root are never restyled.
+ *
+ * Light values come from the brand palette. The dark palette is applied either when the
+ * user's OS prefers dark mode, or when data-secqrt-theme="dark" is set on the root or
+ * SecQRT container element. data-secqrt-theme="light" opts out of the OS preference.
+ */
+
+.secqrt-root,
+.secqrt-app {
+	--secqrt-primary: #003781;
+	--secqrt-primary-hover: #002a62;
+	--secqrt-primary-on-dark: #8fb2ff;
+	--secqrt-primary-soft: #e8efff;
+	--secqrt-link: #003781;
+
+	--secqrt-bg: #f6f8fc;
+	--secqrt-surface: #ffffff;
+	--secqrt-surface-muted: #f1f4fa;
+	--secqrt-border: #e5eaf2;
+	--secqrt-text: #172033;
+	--secqrt-text-muted: #5b6779;
+
+	--secqrt-success: #15803d;
+	--secqrt-warning: #a35207;
+	--secqrt-danger: #dc2626;
+
+	--secqrt-severity-critical: #b91c1c;
+	--secqrt-severity-high: #c2410c;
+	--secqrt-severity-medium: #854d0e;
+	--secqrt-severity-low: #1d4ed8;
+
+	--secqrt-shadow:
+		0 1px 2px rgb(16 24 40 / 0.06), 0 1px 3px rgb(16 24 40 / 0.04);
+	--secqrt-radius: 14px;
+	--secqrt-radius-sm: 8px;
+	--secqrt-focus: 0 0 0 3px rgb(0 55 129 / 0.35);
+
+	color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-secqrt-theme="light"]) .secqrt-root,
+	:root:not([data-secqrt-theme="light"]) .secqrt-app {
+		--secqrt-primary: #3b6fd0;
+		--secqrt-primary-hover: #2f5fb8;
+		--secqrt-primary-on-dark: #8fb2ff;
+		--secqrt-primary-soft: #1a2a4a;
+		--secqrt-link: #8fb2ff;
+
+		--secqrt-bg: #0b1220;
+		--secqrt-surface: #111a2e;
+		--secqrt-surface-muted: #16213a;
+		--secqrt-border: #22304a;
+		--secqrt-text: #e6ecf5;
+		--secqrt-text-muted: #9aa8bd;
+
+		--secqrt-success: #4ade80;
+		--secqrt-warning: #fbbf24;
+		--secqrt-danger: #f87171;
+
+		--secqrt-severity-critical: #fca5a5;
+		--secqrt-severity-high: #fdba74;
+		--secqrt-severity-medium: #fde047;
+		--secqrt-severity-low: #93c5fd;
+
+		--secqrt-shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+		--secqrt-focus: 0 0 0 3px rgb(143 178 255 / 0.45);
+
+		color-scheme: dark;
+	}
+}
+
+:root[data-secqrt-theme="dark"] .secqrt-root,
+:root[data-secqrt-theme="dark"] .secqrt-app,
+.secqrt-root[data-secqrt-theme="dark"],
+.secqrt-app[data-secqrt-theme="dark"] {
+	--secqrt-primary: #3b6fd0;
+	--secqrt-primary-hover: #2f5fb8;
+	--secqrt-primary-soft: #1a2a4a;
+	--secqrt-link: #8fb2ff;
+	--secqrt-bg: #0b1220;
+	--secqrt-surface: #111a2e;
+	--secqrt-surface-muted: #16213a;
+	--secqrt-border: #22304a;
+	--secqrt-text: #e6ecf5;
+	--secqrt-text-muted: #9aa8bd;
+	--secqrt-success: #4ade80;
+	--secqrt-warning: #fbbf24;
+	--secqrt-danger: #f87171;
+	--secqrt-severity-critical: #fca5a5;
+	--secqrt-severity-high: #fdba74;
+	--secqrt-severity-medium: #fde047;
+	--secqrt-severity-low: #93c5fd;
+	--secqrt-shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+	--secqrt-focus: 0 0 0 3px rgb(143 178 255 / 0.45);
+	color-scheme: dark;
+}

@@ -1,6 +1,6 @@
 {
 	"name": "secqrt",
-	"version": "0.5.2",
+	"version": "0.5.3",
 	"private": true,
 	"description": "SecQRT dashboard. Protect. Detect. Secure. by Aidweb Solutions LLP.",
 	"license": "GPL-2.0-or-later",
